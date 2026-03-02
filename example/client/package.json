@@ -1,0 +1,21 @@
+{
+  "name": "react-simple-oauth2-login-example",
+  "version": "0.1.5",
+  "description": "",
+  "scripts": {
+    "build": "parcel build index.html --public-url ./",
+    "start": "parcel index.html --port 1234"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "prop-types": "^15.8.1",
+    "react": "^16.14.0",
+    "react-dom": "^16.14.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.12.3",
+    "parcel": "^2.13.3"
+  }
+}
